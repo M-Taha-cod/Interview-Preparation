@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Prep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="main" aria-label="flashcard quiz shuffled">
+    <!-- question display -->
+    <div class="question-area">
+      <span class="question-label">📌 question</span>
+      <div class="question-text" id="questionDisplay">Loading question…</div>
+    </div>
+
+    <!-- answer input -->
+    <div class="answer-box">
+      <label for="answerInput" class="answer-label">✍️ your answer</label>
+      <div class="input-wrapper">
+        <input type="text" id="answerInput" placeholder="Type your answer here…" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+
+    <!-- actions -->
+    <div class="action-row">
+      <div class="btn-group">
+        <button class="btn btn-primary" id="showAnswerBtn">🔍 show answer</button>
+        <button class="btn btn-secondary" id="nextQuestionBtn">⏩ next</button>
+      </div>
+      <span class="counter" id="questionCounter">1 / 5</span>
+    </div>
+
+    <!-- feedback panel – shows the stored answer + user input, no correct/wrong -->
+    <div class="feedback-panel" id="feedbackPanel">
+      <span class="feedback-icon" id="feedbackIcon">💬</span>
+      <span class="feedback-text" id="feedbackText">answer will appear here</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
