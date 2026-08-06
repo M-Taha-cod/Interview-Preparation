@@ -35,9 +35,7 @@
 
         { question: "Self discipline in a factory on a construction site.?", answer: "Standardize , Sort , Self Discipline, Sweep , Simplify" },
 
-        { question: "Hierarchy of Control?", answer: "12" },
-
-        { question: "What is the square root of 144?", answer: "Elimination - - Physically remove the hazard , Substitution - - Replace the hazard , Engineering Controls - - Isolate people form the hazard , Administrative Controls - - Change the way people work , PPE - - Personal Protective Equipments" },
+        { question: "Hierarchy of Control?", answer: "Elimination - - Physically remove the hazard , Substitution - - Replace the hazard , Engineering Controls - - Isolate people form the hazard , Administrative Controls - - Change the way people work , PPE - - Personal Protective Equipments" },
 
         { question: "Risk Assessment process?", answer: "Step 1 -> Identify the hazard , Step 2 -> Decide who might be harm and how , Step 3 -> Evaluate the risk and decide on precautions , Step 4 -> Record you significant findings and implement them , Step 5 -> Review your risk assessment and update it if necessary" },
 
@@ -48,8 +46,6 @@
         { question: "What extinguisher is preferred to extinguish the electric fire?", answer: "Carbon Dioxide (CO₂) extinguisher - Class C-rated Dry Chemical or Clean Agent extinguishers" },
 
         { question: "Classes of fire and risk?", answer: "Class-A = Combustible Materials , Class-B = Flameable Liquids , Class-C = Flameable Gases , Class-D = Combustible Materials , Class-E = Electic Fire , Class F = Cooking Oil/Fat" },
-
-        { question: "How to use a Fire extinguisher?", answer: "We can use the PASS technique. Pull the pin, Aim at the base of the fire, Squeeze the lever, and Sweep from side to side" },
   
         { question: "What extinguisher is preferred to extinguish the electric fire?", answer: "Carbon Dioxide (CO₂) extinguisher - Class C-rated Dry Chemical or Clean Agent extinguishers" },
   
